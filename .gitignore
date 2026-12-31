@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+*.keystore
+*.jks
+# Compiled APK binaries live on GitHub Releases, not inside git objects.
+*.apk
+/MuseDive-*.zip
+# Pairing files carry Muse tokens: never commit one.
+*muse-pairing*.json
